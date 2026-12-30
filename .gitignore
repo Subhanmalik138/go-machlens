@@ -1,0 +1,5 @@
+/machlens
+*.o
+demo-macho
+demo-fat
+.DS_Store
